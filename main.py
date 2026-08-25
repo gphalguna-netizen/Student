@@ -43,7 +43,7 @@ while True:
         students.append(student)
 
         print("\nStudent added successfully!")
-
+        print("\nStudent thanks !")
     elif choice == "2":
         if not students:
             print("\nNo students found.")
