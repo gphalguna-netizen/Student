@@ -21,7 +21,8 @@ while True:
     print("\n===== Student Information App =====")
     print("1. Add Student")
     print("2. View Students")
-    print("3. Exit")
+    print("3. delete Students")
+    print("4. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -52,6 +53,23 @@ while True:
                 student.display()
 
     elif choice == "3":
+        if not students:
+            print("\nNo students found.")
+        else:
+            student_id = input("Enter Student ID to delete: ")
+
+        found = False
+
+        for student in students:
+            if student.student_id == student_id:
+                students.remove(student)
+                print("\nStudent deleted successfully!")
+                found = True
+                break
+        if not found:
+            print("\nStudent not found.")
+
+    elif choice == "4":
         print("\nThank you!")
         break
 
