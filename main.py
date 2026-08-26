@@ -1,10 +1,11 @@
 class Student:
-    def __init__(self, student_id, name, age, course, email):
+    def __init__(self, student_id, name, age, course, email,mobile):
         self.student_id = student_id
         self.name = name
         self.age = age
         self.course = course
         self.email = email
+        self.mobile=mobile
 
     def display(self):
         print("\n--- Student Information ---")
@@ -13,6 +14,7 @@ class Student:
         print(f"Age    : {self.age}")
         print(f"Course : {self.course}")
         print(f"Email  : {self.email}")
+        print(f"mobile : {self.mobile}")
 
 
 students = []
@@ -31,6 +33,7 @@ while True:
         age = input("Enter Student Age: ")
         course = input("Enter Course: ")
         email = input("Enter Email: ")
+        mobile=input("Enter mobile")
 
         student = Student(
             student_id,
@@ -57,3 +60,4 @@ while True:
 
     else:
         print("\nInvalid choice. Please try again.")
+print("thanks for your support")
